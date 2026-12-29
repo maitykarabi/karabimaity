@@ -1,4 +1,4 @@
-# karabimaity
+# Karabi Maity
 # Hello, I'm Karabi Maity 👋
 
 ### Senior Data Scientist | Machine Learning | Computer Vision | Speech AI | Generative AI
